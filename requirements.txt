@@ -10,3 +10,5 @@ pandas
 flask
 prometheus_client
 sentence-transformers
+
+sdhdahdhoao
